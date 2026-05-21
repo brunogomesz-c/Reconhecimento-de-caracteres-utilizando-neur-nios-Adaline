@@ -1,0 +1,1 @@
+# Reconhecimento-de-caracteres-utilizando-neur-nios-Adaline
